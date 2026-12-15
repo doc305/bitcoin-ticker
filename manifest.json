@@ -1,12 +1,12 @@
 {
   "name": "Bitcoin Ticker",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "ota": {
-        "path": "https://raw.githubusercontent.com/doc305/bitcoin-ticker/main/bitcoin-ticker-4848s040-mempool-standalone-1.0.14.ota.bin",
-        "md5": "1a9819dcbc1ac146951f86ab806abc39"
+        "path": "https://raw.githubusercontent.com/doc305/bitcoin-ticker/main/bitcoin-ticker-4848s040-mempool-standalone-1.0.15.ota.bin",
+        "md5": "3200c5125fbc538bc4acc5a1f34aa05d"
       }
     }
   ]
